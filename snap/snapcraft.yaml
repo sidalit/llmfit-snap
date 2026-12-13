@@ -1,6 +1,6 @@
 name: llmfit
 base: core26
-version: '1.1.23'
+version: '1.1.24'
 title: llmfit
 icon: snap/gui/llmfit.png
 summary: Find local language models that fit your hardware
