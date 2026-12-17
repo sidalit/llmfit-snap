@@ -60,6 +60,7 @@ parts:
     plugin: rust
     source: https://github.com/AlexsJones/llmfit.git
     source-tag: v$SNAPCRAFT_PROJECT_VERSION
+    rust-channel: stable
     rust-path: [llmfit-tui]
     build-packages:
       - build-essential
