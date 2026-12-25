@@ -5,20 +5,30 @@ title: llmfit
 icon: snap/gui/llmfit.png
 summary: Find local language models that fit your hardware
 description: |
-  llmfit compares language models with your CPU, RAM and GPU capacity.
-  Browse recommendations in the terminal, produce JSON reports, download
-  models and connect to running inference servers such as Ollama.
+  llmfit compares language models with your CPU, RAM and GPU capacity. Browse
+  recommendations in the terminal, produce JSON reports, download models and
+  connect to running inference servers such as Ollama.
 
-  Connect hardware access before starting:
+  **Getting started**
+
+  Connect hardware access as shown below. Then browse the models, print a
+  report or open the web dashboard on `http://localhost:8787`:
+
+     llmfit
+     llmfit recommend --json
+     llmfit serve
+
+  **Access**
+
+  To let llmfit detect your hardware, run:
 
      sudo snap connect llmfit:hardware-observe
      sudo snap connect llmfit:system-observe
-     llmfit
 
-  The web dashboard is available with llmfit serve at http://localhost:8787.
-  GPU detection uses kernel and PCI information; NVIDIA memory may be
-  estimated. Use --memory to override it. Host inference executables and
-  hidden model directories are not accessible from this strict snap.
+  The memory of NVIDIA GPUs may be estimated; use --memory to set it. llmfit
+  can use files in your home directory, except hidden model folders such as
+  ~/.cache/huggingface. It cannot start inference programs installed on your
+  system.
 license: MIT
 grade: stable
 confinement: strict
